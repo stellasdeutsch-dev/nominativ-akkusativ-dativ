@@ -333,18 +333,73 @@ h1,h2,h3{overflow-wrap:normal}
 .vb button{border:0;background:var(--paper);display:grid;grid-template-columns:26px minmax(0,1fr);gap:9px;align-items:center;text-align:left;min-height:64px;padding:8px 8px 8px 10px;position:relative;transition:background .2s,color .2s}.vb .ic{width:26px;height:26px}.vb b{display:block;font:400 22px/1.1 var(--serif);letter-spacing:-.03em}.vb small{font-size:14px;line-height:1.2;color:var(--grey);display:block;margin-top:2px}
 .vb em{position:absolute;right:6px;top:6px;color:var(--err)}.vb em .ic{width:17px;height:17px;stroke-width:2}.lead .ic{display:inline-block;vertical-align:-3px;color:var(--err);stroke-width:2}
 .vb button:hover{background:#fff}.vb button[aria-pressed=true]{background:#000;color:#fff}.vb button[aria-pressed=true] small{color:#D0D0D3}.vb button[aria-pressed=true] em{color:#F3A08F}
-#vC{min-height:190px}.exc{gap:20px}.exc .ex{margin-top:8px}.exc h3{font-size:23px}
+#vC{min-height:190px}
 .g4.s button{font-size:clamp(20px,5.7vw,40px)}
 .g3 .yes.k-n{background:var(--nb);color:var(--n)}
 /* шпаргалка */
 .sheet{display:block;width:min(74%,330px);margin-inline:auto;rotate:-2.5deg;border:1px solid var(--line2);transition:rotate .35s var(--ease),translate .35s var(--ease)}.sheet:hover{rotate:0deg;translate:0 -6px}.sheet img{width:100%;height:auto}
 @media(max-width:559px){.clu{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pc{min-height:74px;padding:9px 7px;font-size:23px}.pc small{font-size:13px}.fud button{min-height:104px}.core{min-height:176px}}
-@media(min-width:760px){.room{height:340px}.nine{grid-template-columns:repeat(9,minmax(0,1fr))}.nine button{min-height:74px}.nine b{font-size:21px}.frase.sm{min-height:0}.glue{grid-template-columns:repeat(4,1fr)}.vb{grid-template-columns:repeat(4,1fr)}.vb button{min-height:92px;padding:12px}.exc{grid-template-columns:1fr 1fr;gap:26px 36px}.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.sh .gap{margin-top:0}}
+@media(min-width:760px){.room{height:340px}.nine{grid-template-columns:repeat(9,minmax(0,1fr))}.nine button{min-height:74px}.nine b{font-size:21px}.frase.sm{min-height:0}.glue{grid-template-columns:repeat(4,1fr)}.vb{grid-template-columns:repeat(4,1fr)}.vb button{min-height:92px;padding:12px}.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.sh .gap{margin-top:0}}
 @media(min-width:1080px){.vb b{font-size:27px}.vb small{font-size:16px}.nine b{font-size:28px}}
 .frase.sm{min-height:calc(2.56em + 20px);padding-top:14px}.nine{border-bottom:0}#ms .under{min-height:62px}
 @media(min-width:760px){.frase.sm{min-height:0}}
 @media(max-width:759px){.frase.sm.l{font-size:21px;line-height:1.5}}
 @media(min-width:760px) and (max-width:1079px){.nine button{padding-inline:2px}.nine b{font-size:18px}}
+
+/* вернулось из длинной версии */
+.dos{border:1px solid #3a3a3c;display:grid}
+.dos li{list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:center;padding:15px 14px;border-top:1px dashed #3a3a3c;line-height:1.4}
+.dos li:first-child{border-top:0}
+.stamp{font:500 16px/1.2 var(--mono);letter-spacing:-.03em;padding:6px 9px;background:#2a2b2e;color:#C9C9CC;white-space:nowrap;transform:rotate(-3deg)}
+.stamp.a{background:var(--ab);color:var(--a)}
+.stamp.d{background:var(--db);color:var(--d)}
+.lane{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.blk{background:#26272B;border:1px solid #55565C;padding:12px 14px;display:grid;gap:4px;font:390 clamp(24px,6.6vw,38px)/1.1 var(--serif);letter-spacing:-.03em;flex:1 1 auto}
+.blk small{font:400 15px/1.2 var(--mono);letter-spacing:-.03em;color:#B9B9BC}
+.blk.a{background:var(--ab);color:var(--a);border-color:var(--ab)}
+.blk.d{background:var(--db);color:var(--d);border-color:var(--db)}
+.blk.a small{color:#2B558F}
+.blk.d small{color:#47651C}
+.forge{border:1px solid #3a3a3c;display:grid}
+.forge .l{padding:6px 14px 16px}
+.forge fieldset{border:0;border-top:1px dashed #3a3a3c;padding:16px 0;min-width:0}
+.forge fieldset:first-child{border-top:0}
+.forge legend{font:390 24px/1.2 var(--serif);letter-spacing:-.025em;padding:0;float:left;width:100%;margin-bottom:10px}
+.forge .r{background:#1A1B1E var(--tex);position:relative;min-height:300px;overflow:hidden;border-top:1px solid #3a3a3c}
+.stack{position:absolute;left:50%;top:50%;width:230px;height:150px;margin:-40px 0 0 -118px;transform-style:preserve-3d;transform:rotateX(54deg) rotateZ(-30deg)}
+.slab{position:absolute;inset:0;background:#3A3B40;border:1px solid #6b6c72;transform:translateZ(var(--z));display:grid;align-content:end;padding:10px 12px;font:390 25px/1 var(--serif);letter-spacing:-.02em;color:#fff;transition:background .4s,color .4s}
+.slab:before{content:"";position:absolute;left:-1px;right:-1px;top:100%;height:22px;background:#141517;transform-origin:50% 0;transform:rotateX(-90deg)}
+.slab:after{content:"";position:absolute;top:-1px;bottom:-1px;left:100%;width:22px;background:#85868C;transform-origin:0 50%;transform:rotateY(90deg)}
+.slab small{font:400 14px/1.3 var(--mono);color:#C4C4C8;letter-spacing:-.03em}
+.slab.n{background:var(--nb);color:var(--n)}
+.slab.a{background:var(--ab);color:var(--a)}
+.slab.d{background:var(--db);color:var(--d)}
+.slab.n small,.slab.a small,.slab.d small{color:inherit}
+.res{padding:16px 14px;border-top:1px solid #3a3a3c;display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:8px 12px;align-items:center}
+.res .big{font:390 clamp(29px,8vw,46px)/1.15 var(--serif);letter-spacing:-.035em}
+.res p{grid-column:1/-1;color:#ABABAD}
+.exc{display:grid;gap:10px}
+.exc article{border:1px solid var(--line2);background:rgba(255,255,255,.5);padding:20px 16px;display:grid;gap:12px;align-content:start;transition:background .2s}
+.exc article:hover{background:#fff}
+.morph{font:390 clamp(30px,8.6vw,46px)/1.15 var(--serif);letter-spacing:-.04em}
+.morph em{font-style:normal;background:var(--yel);padding:0 .08em;display:inline-block}
+@media(min-width:760px){.exc{grid-template-columns:1fr 1fr}.exc article{padding:26px 24px}.blk{flex:0 1 auto;padding:16px 22px}.dos li{padding:18px 22px}}
+@media(min-width:1080px){.forge{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.forge .l{padding:14px 36px 24px}.forge .r{border-top:0;border-left:1px solid #3a3a3c}.forge .res{grid-column:1/-1;padding:26px 36px}.stack{width:330px;height:215px;margin:-40px 0 0 -170px}.slab{font-size:34px;padding:14px 18px}.slab small{font-size:16px}.slab:before{height:34px}.slab:after{width:34px}}
+.slab{transform-style:preserve-3d}
+.morph em.k-n{background:var(--nb)}
+.morph em.k-a{background:var(--ab)}
+.morph em.k-d{background:var(--db)}
+.stack{--g:50px}
+.slab:before{height:12px!important}
+.slab:after{width:12px!important}
+@media(min-width:1080px){.stack{--g:78px;margin-top:-20px}.slab:before{height:16px!important}.slab:after{width:16px!important}}
+.sheet>div,.facts div,.dos li{transition:background .2s}
+.dos li:hover{background:#1A1B1E}
+.q3{display:grid;gap:10px}.q3 article{border:1px solid var(--line2);background:rgba(255,255,255,.55);padding:16px 14px 6px;display:grid;gap:10px;align-content:start;transition:background .2s}.q3 article:hover{background:#fff}.q3 h3 .k{font-size:27px}.q3 .ic{width:34px;height:34px}
+.qq{display:flex;flex-wrap:wrap;gap:6px}.qq span{padding:5px 9px;font-size:15px;line-height:1.2}.qq b{font-weight:500}.c-n .qq span{background:var(--nb);color:var(--n)}.c-a .qq span{background:var(--ab);color:var(--a)}.c-d .qq span{background:var(--db);color:var(--d)}.q3 .ex:last-child{border-bottom:0}
+.trap{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:start;padding:14px;border:1px dashed var(--err);line-height:1.45}.trap .ic{color:var(--err);stroke-width:2;margin-top:2px}
+.exc article .ex:last-child{border-bottom:0}
+@media(min-width:760px){.q3 article{padding:22px 20px 8px}}@media(min-width:1080px){.q3{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style><style>.nw{white-space:nowrap}.hi{background:var(--yel);color:var(--ink);font-weight:600;padding:0 .22em;white-space:nowrap}
 .btn.inv{background:#fff;color:#000;border-color:#fff}.btn.inv:hover{background:var(--ab);border-color:var(--ab)}
 .btn.inv2,.end .btn.inv2{background:none;color:#fff;border:1px dashed #A9B4C8}.btn.inv2:hover,.end .btn.inv2:hover{background:#fff;color:#000;border-style:solid}
@@ -445,7 +500,7 @@ input[type=range]:hover::-webkit-slider-thumb{background:var(--blue)}
 
 <header class="top"><div class="wrap">
 <div class="bar"><a class="logo" href="#start"><img src="media/logo.webp" width="27" height="27" alt="">Stellas</a>
-<nav aria-label="Разделы"><a href="#chto">Поводок</a><a href="#kuda">Куда и где</a><a href="#tablica">Таблица</a><a href="#predlogi">Предлоги</a><a href="#glagoly">Глаголы</a><a href="#igra">Игра</a><a href="#platforma">Платформа</a><a href="#ekzamen">Экзамен</a></nav>
+<nav aria-label="Разделы"><a href="#chto">Поводок</a><a href="#mesta">Места</a><a href="#voprosy">Вопросы</a><a href="#tablica">Таблица</a><a href="#sborka">Сборка</a><a href="#predlogi">Предлоги</a><a href="#glagoly">Глаголы</a><a href="#igra">Игра</a><a href="#platforma">Платформа</a><a href="#ekzamen">Экзамен</a></nav>
 <button class="menu" aria-expanded="false" aria-controls="drop"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg><span>Разделы</span></button>
 <a class="btn" href="#cena">Вся платформа</a>
 <div class="prog strip" aria-hidden="true"><i class="s2" style="--f:3"></i><i class="s3" style="--f:2"></i><i class="s1" style="--f:4"></i><i class="s4"></i><i class="s5" style="--f:2"></i><i class="s2" style="--f:2"></i><i class="s1" style="--f:2"></i></div></div>
@@ -489,6 +544,15 @@ input[type=range]:hover::-webkit-slider-thumb{background:var(--blue)}
 <div class="tabs" style="--c:2;border-width:1px 0 0" id="bT"><button aria-pressed="true">Кусает собака</button><button aria-pressed="false">Кусает мужчина</button></div></div>
 </div></section>
 
+<section id="voprosy" data-nav="Вопросы к слову"><div class="wrap in">
+<div class="head"><h2>Спроси, и слово само расскажет</h2><p class="lead">Задал вопрос, получил падеж. По-русски ты это делаешь с третьего класса.</p></div>
+<div class="q3 gap">
+<article class="c-n"><svg class="ic" style="width:34px;height:34px" aria-hidden="true"><use href="#i-paw"/></svg><h3><span class="k k-n" lang="de">Nominativ</span></h3><div class="qq"><span>кто? <b lang="de">wer?</b></span><span>что? <b lang="de">was?</b></span></div><div class="ex"><button class="say" data-say="Der Hund schläft." aria-label="Послушать: Der Hund schläft."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de"><span class="k k-n">Der</span> Hund schläft.</b><i>Кто спит? Собака.</i></div></div><div class="ex"><button class="say" data-say="Das ist ein Supermarkt." aria-label="Послушать: Das ist ein Supermarkt."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Das ist <span class="k k-n">ein</span> Supermarkt.</b><i>Что это? Супермаркет.</i></div></div></article>
+<article class="c-a"><svg class="ic" style="width:34px;height:34px" aria-hidden="true"><use href="#i-eye"/></svg><h3><span class="k k-a" lang="de">Akkusativ</span></h3><div class="qq"><span>кого? <b lang="de">wen?</b></span><span>что? <b lang="de">was?</b></span><span>куда? <b lang="de">wohin?</b></span></div><div class="ex"><button class="say" data-say="Ich sehe den Hund." aria-label="Послушать: Ich sehe den Hund."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Ich sehe <span class="k k-a">den</span> Hund.</b><i>Кого вижу? Собаку.</i></div></div><div class="ex"><button class="say" data-say="Ich kaufe einen Kaffee." aria-label="Послушать: Ich kaufe einen Kaffee."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Ich kaufe <span class="k k-a">einen</span> Kaffee.</b><i>Что покупаю? Кофе.</i></div></div></article>
+<article class="c-d"><svg class="ic" style="width:34px;height:34px" aria-hidden="true"><use href="#i-umb"/></svg><h3><span class="k k-d" lang="de">Dativ</span></h3><div class="qq"><span>кому? <b lang="de">wem?</b></span><span>где? <b lang="de">wo?</b></span><span>когда? <b lang="de">wann?</b></span><span>откуда? <b lang="de">woher?</b></span></div><div class="ex"><button class="say" data-say="Ich helfe dem Hund." aria-label="Послушать: Ich helfe dem Hund."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Ich helfe <span class="k k-d">dem</span> Hund.</b><i>Кому помогаю? Собаке.</i></div></div><div class="ex"><button class="say" data-say="Ich komme am Abend." aria-label="Послушать: Ich komme am Abend."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Ich komme <span class="k k-d">am</span> Abend.</b><i>Когда приду? Вечером.</i></div></div></article></div>
+<p class="trap gap"><svg class="ic" aria-hidden="true"><use href="#i-warn"/></svg><span>“Что?” живёт в двух падежах. Кофе стоит на столе: это <span class="k k-n" lang="de">Nominativ</span>. Я пью кофе: <span class="k k-a" lang="de">Akkusativ</span>.</span></p>
+</div></section>
+
 <section id="kuda" data-nav="Куда и где"><div class="wrap in">
 <h2>Бежит в магазин. Сидит в магазине</h2>
 <div class="market gap"><div class="hall" id="hall"><svg id="hallS" aria-hidden="true"></svg><div class="sign" id="hSign" lang="de">Supermarkt</div><svg class="pup" id="pup" viewBox="0 0 222 112" style="--c:#143F86" aria-hidden="true"><g class="dog"><g class="tail"><path d="M44 60Q22 50 18 22" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/></g><path d="M52 50h98q20 0 20 18v12q0 14-16 14H54q-18 0-18-20v-6q0-18 16-18z"/><path d="M50 84h14v24h6v4H50zM72 88h12v20h6v4H72zM134 88h12v20h6v4h-18zM154 84h13v24h6v4h-19z"/><path d="M140 58l14-30q6-14 24-14h6q12 0 15 11l17 8q6 4 2 11l-6 4-26 2q-8 2-12 14l-8 14z"/><path d="M164 18q-13 4-13 23 0 15 10 15 10 0 11-15 2-16-8-23z" fill="#63646B"/><rect x="186" y="23" width="6" height="6" fill="#fff"/><path d="M147 47l22 14" stroke="var(--c,#143F86)" stroke-width="8" fill="none"/></g></svg></div>
@@ -514,6 +578,23 @@ input[type=range]:hover::-webkit-slider-thumb{background:var(--blue)}
 
 <aside class="tease"><div class="wrap in"><p>Таблицу ты забудешь. <b>В Stellas она возвращается сама.</b></p><a class="btn" href="#platforma">Как это <svg class="ic" aria-hidden="true"><use href="#i-go"/></svg></a></div></aside>
 
+<section class="dark" id="sborka" data-nav="Собери фразу"><div class="wrap in">
+<div class="head"><h2>Три вопроса, и артикль готов</h2><p class="lead grey">Какой род? Знакомы? Что с ней делают? Три нажатия, и артикль стоит у двери.</p></div>
+<div class="forge gap"><div class="l" id="fg"><fieldset><legend>Кто у нас</legend><div class="opts o3" data-k="0"><button aria-pressed="true">собака, der Hund</button><button aria-pressed="false">кошка, die Katze</button><button aria-pressed="false">лошадь, das Pferd</button></div></fieldset><fieldset><legend>Знакомы?</legend><div class="opts o2" data-k="1"><button aria-pressed="true">Нет, какая-то: ein</button><button aria-pressed="false">Да, та самая: der</button></div></fieldset><fieldset><legend>Что происходит</legend><div class="opts o3" data-k="2"><button aria-pressed="false">Это она</button><button aria-pressed="true">Вижу ее</button><button aria-pressed="false">Помогаю ей</button></div></fieldset></div>
+<div class="r" aria-hidden="true"><div class="stack" lang="de"><div class="slab" style="--z:calc(var(--g)*0)"><span><small lang="ru">род</small><br><span id="s0">der</span></span></div><div class="slab" style="--z:calc(var(--g)*1)"><span><small lang="ru">знакомство</small><br><span id="s1">ein</span></span></div><div class="slab a" id="sl2" style="--z:calc(var(--g)*2)"><span><small id="s2q" lang="ru">кого?</small><br><span id="s2">einen</span></span></div></div></div>
+<div class="res"><div class="big" lang="de" id="fRes"></div><button class="say" id="fS" aria-label="Послушать"><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><p id="fWhy"></p></div></div>
+</div></section>
+
+<section class="dark" id="dopros" data-nav="Допрос подарка"><div class="wrap in">
+<div class="two"><div class="st"><h2>Допрос подарка</h2><p class="grey" style="margin-top:22px">Я дарю другу подарок. Кто в каком падеже, никто не признаётся.</p></div>
+<ul class="dos gap" style="padding:0" id="dos">
+<li><span>Кто дарит? Подарок дарит? Подарок молчит. Дарю я.</span><span class="stamp" lang="de" style="background:var(--nb);color:var(--n)">ich</span></li>
+<li><span>Кому дарят? Подарку? Подарку еще никто ничего не дарил. Другу.</span><span class="stamp d" lang="de">dem Freund</span></li>
+<li><span>Что дарят? Вот теперь подарок.</span><span class="stamp a" lang="de">ein Geschenk</span></li></ul></div>
+<div class="lane" lang="de" id="lane"><div class="blk" style="background:var(--nb);color:var(--n);border-color:var(--nb)"><small lang="ru" style="color:inherit">кто?</small>Ich</div><div class="blk"><small lang="ru">что делает?</small>schenke</div><div class="blk d"><small lang="ru">кому?</small>dem Freund</div><div class="blk a"><small lang="ru">что?</small>ein Geschenk.</div></div>
+<div style="display:flex;gap:14px;align-items:center;margin-top:18px"><button class="say" data-say="Ich schenke dem Freund ein Geschenk." aria-label="Послушать"><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><p class="grey">Сначала кому, потом что. Подарок среднего рода, ein остался ein.</p></div>
+</div></section>
+
 <section id="predlogi" data-nav="Предлоги, которые всё решили"><div class="wrap in">
 <div class="head"><h2>Тут предлог всё решил за тебя</h2><p class="lead">Куда, где, кого? Неважно. Увидел слово, падеж готов.</p></div>
 <div class="gap"><h3 class="hk"><span class="k k-d" lang="de">Dativ</span> всегда</h3><div class="clu" id="clu"></div>
@@ -525,8 +606,19 @@ input[type=range]:hover::-webkit-slider-thumb{background:var(--blue)}
 <div class="head"><h2>16 глаголов. В восьми русский врёт</h2><p class="lead">Ищи <svg class="ic" aria-hidden="true"><use href="#i-warn"/></svg>. Там по-русски падеж другой.</p></div>
 <div class="gap"><div class="tabs" id="vT" style="--c:2"><button aria-pressed="true">Кого? Akkusativ</button><button aria-pressed="false">Кому? Dativ</button></div>
 <div class="core" id="vC" aria-live="polite"></div><div class="vb" id="vG"></div></div>
-<details class="fold"><summary>Пять исключений с характером <svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="fb exc"><div><h3>После sein поводок не меняют</h3><div class="ex"><button class="say" data-say="Das ist ein Hund." aria-label="Послушать: Das ist ein Hund."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Das ist <span class="k k-n">ein</span> Hund.</b><i>Это собака. Не einen.</i></div></div></div><div><h3>Много кому: в конце ещё n</h3><div class="ex"><button class="say" data-say="Ich fahre mit den Kindern." aria-label="Послушать: Ich fahre mit den Kindern."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Ich fahre mit <span class="k k-d">den</span> Kindern.</b><i>Еду с детьми. die Kinder, den Kindern.</i></div></div></div><div><h3>Слабые мужчины цепляют n</h3><div class="ex"><button class="say" data-say="Ich frage den Kollegen." aria-label="Послушать: Ich frage den Kollegen."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Ich frage <span class="k k-a">den</span> Kollegen.</b><i>Спрашиваю коллегу. Ещё Herrn, Jungen, Nachbarn, Studenten.</i></div></div></div><div><h3>Домой без артикля</h3><div class="ex"><button class="say" data-say="Ich gehe nach Hause." aria-label="Послушать: Ich gehe nach Hause."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Ich gehe nach Hause.</b><i>Иду домой. А дома: zu Hause.</i></div></div></div><div><h3>Сначала кому, потом что</h3><div class="ex"><button class="say" data-say="Ich schenke dem Freund ein Buch." aria-label="Послушать: Ich schenke dem Freund ein Buch."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Ich schenke <span class="k k-d">dem</span> Freund <span class="k k-a">ein</span> Buch.</b><i>Дарю другу книгу.</i></div></div></div></div></details>
+
 </div></section>
+
+<section id="isklyucheniya" data-nav="Исключения"><div class="wrap in">
+<div class="head"><h2>Мне сказали, исключений нет</h2><p class="lead">Я обрадовался. Потом пришли исключения. Их пять, и все с характером.</p></div>
+<div class="exc gap" id="exc">
+<article><h3>nach и zu плевать хотели на “куда”</h3><div class="morph" lang="de"><span class="nw">zu<em class="k-d">m</em> Arzt,</span> <span class="nw">zu<em class="k-d">r</em> Schule</span></div><p>Куда? К врачу. А будет Dativ: zu и nach всегда с ним.</p><div class="ex"><button class="say" data-say="Wir gehen zur Schule." aria-label="Послушать: Wir gehen zur Schule."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Wir gehen <span class="k k-d">zur</span> Schule.</b><i>Мы идем в школу. zur это zu der.</i></div></div></article>
+<article><h3>Много кого-то в Dativ просят n</h3><div class="morph" lang="de"><span class="nw">die Kinder,</span> <span class="nw">den Kinder<em class="k-d">n</em></span></div><p>Хвост вырастает у самого слова. Уже есть n или s? Не трогаем: den Frauen, den Autos.</p><div class="ex"><button class="say" data-say="Ich fahre mit den Kindern." aria-label="Послушать: Ich fahre mit den Kindern."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Ich fahre mit <span class="k k-d">den</span> Kindern.</b><i>Я еду с детьми.</i></div></div></article>
+<article><h3>Слабые мужчины</h3><div class="morph" lang="de"><span class="nw">der Kollege,</span> <span class="nw">den Kollege<em class="k-a">n</em></span></div><p>Herr, Kollege, Junge, Student. При den и dem хватаются за n.</p><div class="ex"><button class="say" data-say="Ich frage den Kollegen." aria-label="Послушать: Ich frage den Kollegen."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Ich frage <span class="k k-a">den</span> Kollegen.</b><i>Я спрашиваю коллегу.</i></div></div></article>
+<article><h3>После sein поводок не меняют</h3><div class="morph" lang="de">Das ist <em class="k-n">ein</em> Hund</div><p>sein, werden, heißen, bleiben. Слева собака и справа собака, обе в Nominativ.</p><div class="ex"><button class="say" data-say="Er bleibt ein Freund." aria-label="Послушать: Er bleibt ein Freund."><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">Er bleibt <span class="k k-n">ein</span> Freund.</b><i>Он остается другом. Не einen.</i></div></div></article>
+
+<article><h3>А где четвертый</h3><div class="morph" lang="de">Genitiv</div><p>Отвечает на “чей?” и живёт в письмах и договорах. Он подождёт, он привык.</p><div class="ex"><button class="say" data-say="das Auto des Nachbarn" aria-label="Послушать: das Auto des Nachbarn"><svg class="ic" aria-hidden="true"><use href="#i-say"/></svg></button><div><b class="de" lang="de">das Auto des Nachbarn</b><i>машина соседа. Чья?</i></div></div></article>
+</div></div></section>
 
 <section id="igra" class="dark" data-nav="Игра: десять ловушек"><div class="wrap in">
 <h2>Десять ловушек. Русский уже подсказывает</h2>
@@ -637,6 +729,12 @@ if(G&&!RM&&!q)G.from('#g4 button',{yPercent:-30,rotation:-6,duration:.4,stagger:
 $('#g4').onclick=function(e){var b=e.target.closest('button');if(b){speak(b.dataset.t,b);if(G&&!RM)G.fromTo(b,{scale:.84},{scale:1,duration:.4,ease:'back.out(2.4)',overwrite:true})}};
 $$('#tT button').forEach(function(b,i){b.onclick=function(){press($('#tT'),b);tbl(i)}});tbl(0,true);
 $('#tp tbody').innerHTML=[['я','ich','mich','mir'],['ты','du','dich','dir'],['он','er','ihn','ihm'],['она','sie','sie','ihr'],['оно','es','es','ihm'],['мы','wir','uns','uns'],['вы, ребята','ihr','euch','euch'],['они','sie','sie','ihnen'],['вы, вежливо','Sie','Sie','Ihnen']].map(function(r){return '<tr><th scope="row">'+r[0]+'</th>'+[1,2,3].map(function(c){return '<td data-l="'+LB[c-1]+'"><span class="k k-'+CC[c-1]+(c===2&&r[2]===r[1]?' same':'')+'" lang="de">'+r[c]+'</span></td>'}).join('')+'</tr>'}).join('');
+/* сборка */
+var FN=[['Hund',['der','den','dem'],['ein','einen','einem'],'мужской','der'],['Katze',['die','die','der'],['eine','eine','einer'],'женский','die'],['Pferd',['das','das','dem'],['ein','ein','einem'],'средний','das']],FV=['Das ist ','Ich sehe ','Ich helfe '],FQ=['кто это?','кого вижу?','кому помогаю?'],fs=[0,0,1];
+function forge(q){var n=FN[fs[0]],art=n[fs[1]?1:2],a=art[fs[2]],c=CC[fs[2]],same=a===art[0];$('#fRes').innerHTML=FV[fs[2]]+'<span class="k k-'+c+'">'+a+'</span> '+n[0]+'.';$('#fS').dataset.say=FV[fs[2]]+a+' '+n[0]+'.';
+ $('#fWhy').textContent=[ 'Это Nominativ. Артикль из словаря, трогать не надо.', same?'Это Akkusativ. Род '+n[3]+', артикль не меняется. Повезло.':'Это Akkusativ. Род мужской, значит '+art[0]+' превращается в '+a+'.', 'Это Dativ, helfen всегда спрашивает кому. '+art[0]+' превращается в '+a+'.'][fs[2]];
+ $('#s0').textContent=n[4];$('#s1').textContent=art[0];$('#s2q').textContent=FQ[fs[2]];flip($('#s2'),a);$('#sl2').className='slab '+c;if(G&&!RM&&!q){var g=parseFloat(getComputedStyle($('.stack')).getPropertyValue('--g'))||50;G.fromTo('.slab',{z:function(i){return i*g+90}},{z:function(i){return i*g},duration:.6,stagger:.07,ease:'bounce.out',overwrite:true});pop($('#fRes .k'))}}
+$$('#fg .opts').forEach(function(o){$$('button',o).forEach(function(b,i){b.onclick=function(){fs[+o.dataset.k]=i;press(o,b);forge()}})});forge(true);
 /* девять мест: x, низ, масштаб, поворот, слой */
 var MS=[['in','в',[330,150,.4,0,1],'springt [a:in den] Karton','прыгает в коробку','sitzt [d:im] Karton','сидит в коробке'],
 ['an','к, у',[20,206,.44,-32,0],'geht [a:an den] Tisch','идёт к столу','steht [d:am] Tisch','стоит у стола'],
